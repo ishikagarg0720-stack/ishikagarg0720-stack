@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I am Ishika Garg!
+## About Me
+- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2026–30)
+- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
+- Interested in: AI-ML / Full-Stack Development
 
-<!--
-**ishikagarg0720-stack/ishikagarg0720-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Technical Skills
 
-Here are some ideas to get you started:
+| Category | Technologies |
+| :--- | :--- |
+| Languages | Python (Beginner), Bash / Shell Scripting |
+| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
+| Concepts | File Systems, Process Management, REST APIs, Markdown |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- [CSE103 Lab — LAB 3](https://github.com)
+  Git workflows, API interaction, and Markdown documentation
+
+## Currently Working On
+- Semester 1 lab projects and building daily problem-solving habits
+
+## Connect With Me
+- LinkedIn: [Add LinkedIn URL after Step 3]
+- Email: 2601410033@krmu.edu.in
+-
