@@ -20,6 +20,6 @@
 - Semester 1 lab projects and building daily problem-solving habits
 
 ## Connect With Me
-- LinkedIn: [Add LinkedIn URL after Step 3]
+- LinkedIn: https://www.linkedin.com/in/ishika-garg-4a2862435?utm_source=share_via&utm_content=profile&utm_medium=member_android
 - Email: 2601410033@krmu.edu.in
 -
